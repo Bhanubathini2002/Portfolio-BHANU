@@ -25,6 +25,8 @@ const STATUS_TEXT: Record<Status, string> = {
 const reachLinks: { icon: IconName; label: string; href: string; external?: boolean }[] = [
   { icon: "mail", label: links.email, href: `mailto:${links.email}` },
   { icon: "phone", label: links.phoneLabel, href: `tel:${links.phoneHref}` },
+  { icon: "link", label: "SLRB Labs", href: links.slrb, external: true },
+  { icon: "link", label: "Explorejobs", href: links.explorejobs, external: true },
   { icon: "github", label: "GitHub", href: links.github, external: true },
   { icon: "linkedin", label: "LinkedIn", href: links.linkedin, external: true },
 ];
@@ -87,7 +89,7 @@ function Contact() {
       <div className="wrap contact">
         <div>
           <h2 id="contact-heading">Contact</h2>
-          <p className="contact-lede">Send a note about a project or a role.</p>
+          <p className="contact-lede">A product, a build, or a role. SLRB Labs, Explorejobs, GitHub, and LinkedIn are linked below.</p>
           <ul className="reach">
             {reachLinks.map((item) => (
               <li key={item.label}>

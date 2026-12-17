@@ -9,11 +9,11 @@ function Timeline() {
       <div className="wrap">
         <div className="block-head">
           <h2 id="history-heading">Career history</h2>
-          <p>Machine learning engineering since 2020, GenAI engineering since 2023.</p>
+          <p>SLRB Labs is the current public build. GenAI engineering at Mondee since 2023, machine learning since 2020.</p>
         </div>
         <ol className="roles">
           {roles.map((role) => (
-            <li className="role" key={role.title}>
+            <li className="role" key={`${role.when}-${role.title}`}>
               <div className="when">{role.when}</div>
               <div>
                 <h3>{role.title}</h3>

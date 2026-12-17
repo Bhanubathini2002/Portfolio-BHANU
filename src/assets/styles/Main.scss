@@ -51,6 +51,9 @@
 .up { color: var(--positive); }
 .down { color: var(--negative); }
 .console-foot { padding: 10px 16px 12px; border-top: 1px solid var(--line); }
+.console-foot a { color: var(--text-2); }
+.console-foot a:hover { color: var(--text); }
+.result td .mono { display: block; margin-top: 2px; }
 
 @media (prefers-reduced-motion: no-preference) {
   .rise { animation: rise 480ms var(--ease) both; }

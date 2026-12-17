@@ -8,15 +8,15 @@ function About() {
         <h2 id="about-heading">About</h2>
         <div className="about-body">
           <p>
-            I'm a software engineer focused on generative AI, mostly agentic systems that turn LLM capabilities into
-            dependable, user-facing products. I build, test and deploy AI agents in Python with modern agent frameworks,
-            retrieval-augmented generation, vector databases and structured evaluation pipelines that keep quality,
-            safety and consistency in check in real use.
+            I build generative AI as software people can run: agents, retrieval, and the production systems around
+            them. SLRB Labs, a brand of Cosmic Reality LLC, is where that work is public. Explorejobs is the product.
+            The projects list is the rest of the IP portfolio, with simulator demos labeled as such.
           </p>
           <p>
-            I'm deepening my work in LLMs, RAG architectures and multi-agent systems while keeping strong software
-            engineering fundamentals, and I like to ship complete solutions. Data Copilot is the project that shows
-            this best.
+            I have been a GenAI engineer at Mondee since 2023, and a machine learning engineer before that. My M.S.
+            is in Computer Science from Northwest Missouri State University. In 2025 I contributed to a Springer
+            chapter on conversational AI in healthcare, covering privacy, security, ethics, transparency, and harm
+            prevention. The same profile is on LinkedIn.
           </p>
         </div>
       </div>

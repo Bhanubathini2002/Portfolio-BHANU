@@ -2,13 +2,14 @@ import React from "react";
 import { render, screen, fireEvent } from "@testing-library/react";
 import App from "./App";
 import { validate } from "./components/Contact";
-import { formatChange } from "./components/CopilotPreview";
 
 jest.mock("@emailjs/browser", () => ({ send: jest.fn(() => Promise.resolve()) }));
 
 test("renders the headline and every section", () => {
   render(<App />);
-  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/LLM agents/);
+  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/SLRB Labs/);
+  expect(screen.getByRole("link", { name: "Open Explorejobs" })).toHaveAttribute("href", "https://explorejobs.tech");
+  expect(screen.getByRole("link", { name: /Lattice/ })).toHaveAttribute("href", "https://lattice.slrblabs.com/");
   ["Expertise", "Career history", "Projects", "About", "Contact"].forEach((name) => {
     expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
   });
@@ -33,7 +34,12 @@ test("validate flags only blank fields", () => {
   expect(validate({ name: " ", reach: "a@b.co", message: "hi" })).toEqual({ name: true, reach: false, message: false });
 });
 
-test("formatChange uses a sign and one decimal", () => {
-  expect(formatChange(8.4)).toBe("+8.4%");
-  expect(formatChange(-2.7)).toBe("−2.7%");
+test("contact lists the live sites and LinkedIn", () => {
+  render(<App />);
+  const linkedin = screen.getAllByRole("link", { name: "LinkedIn" });
+  expect(linkedin.length).toBeGreaterThan(0);
+  linkedin.forEach((link) => {
+    expect(link).toHaveAttribute("href", "https://www.linkedin.com/in/bhanu-prakash-1106151b5");
+  });
+  expect(screen.getAllByRole("link", { name: "Explorejobs" }).length).toBeGreaterThan(0);
 });

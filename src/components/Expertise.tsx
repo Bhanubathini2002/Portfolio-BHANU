@@ -9,7 +9,7 @@ function Expertise() {
       <div className="wrap">
         <div className="block-head">
           <h2 id="expertise-heading">Expertise</h2>
-          <p>Three areas I work across, from the model layer to deployment.</p>
+          <p>Three areas the current work sits in, from the product people use to the systems under it.</p>
         </div>
         <div className="cols">
           {expertise.map((area) => (
