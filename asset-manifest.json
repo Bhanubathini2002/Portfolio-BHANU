@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/Portfolio-BHANU/static/css/main.1cd3c1b1.css",
-    "main.js": "/Portfolio-BHANU/static/js/main.a4d657a3.js",
+    "main.js": "/Portfolio-BHANU/static/js/main.1bfcfdd6.js",
     "static/js/453.cba9e5b1.chunk.js": "/Portfolio-BHANU/static/js/453.cba9e5b1.chunk.js",
     "static/media/profilephoto.png": "/Portfolio-BHANU/static/media/profilephoto.9f9538b07955646dc556.png",
     "index.html": "/Portfolio-BHANU/index.html",
     "main.1cd3c1b1.css.map": "/Portfolio-BHANU/static/css/main.1cd3c1b1.css.map",
-    "main.a4d657a3.js.map": "/Portfolio-BHANU/static/js/main.a4d657a3.js.map",
+    "main.1bfcfdd6.js.map": "/Portfolio-BHANU/static/js/main.1bfcfdd6.js.map",
     "453.cba9e5b1.chunk.js.map": "/Portfolio-BHANU/static/js/453.cba9e5b1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1cd3c1b1.css",
-    "static/js/main.a4d657a3.js"
+    "static/js/main.1bfcfdd6.js"
   ]
 }
