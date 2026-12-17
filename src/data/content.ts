@@ -38,7 +38,7 @@ export const roles = [
   {
     when: "2026 – present",
     title: "Building SLRB Labs",
-    where: "SLRB Labs · Cosmic Reality LLC",
+    where: "SLRB Labs",
     tags: ["Explorejobs", "Agents", "RAG", "Lattice", "MCP", "Evals", "Live products"],
   },
   {
