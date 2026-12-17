@@ -7,7 +7,8 @@ jest.mock("@emailjs/browser", () => ({ send: jest.fn(() => Promise.resolve()) })
 
 test("renders the headline and every section", () => {
   render(<App />);
-  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/SLRB Labs/);
+  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("I build production AI systems");
+  expect(screen.getByText("AI engineer")).toBeInTheDocument();
   expect(screen.getByRole("link", { name: "Open Explorejobs" })).toHaveAttribute("href", "https://explorejobs.tech");
   expect(screen.getByRole("link", { name: /Lattice/ })).toHaveAttribute("href", "https://lattice.slrblabs.com/");
   ["Expertise", "Career history", "Projects", "About", "Contact"].forEach((name) => {

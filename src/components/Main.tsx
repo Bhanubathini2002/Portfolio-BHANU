@@ -13,10 +13,10 @@ function Main() {
             <img src={profile} alt="Bhanu Prakash Bathini" width={40} height={40} />
             <div>
               <b>Bhanu Prakash Bathini</b>
-              <span>AI engineer · SLRB Labs</span>
+              <span>AI engineer</span>
             </div>
           </div>
-          <h1 id="hero-heading">I build production AI systems at SLRB Labs</h1>
+          <h1 id="hero-heading">I build production AI systems</h1>
           <p className="lede">
             Explorejobs is live: it finds roles, tailors a resume from your own experience, and applies on the
             employer’s site after you review it. Lattice, the service stack, and the Forge demos ship beside it.
