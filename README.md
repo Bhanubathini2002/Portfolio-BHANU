@@ -100,3 +100,12 @@ You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/)
    npm install --save -dev gh-pages
    npm run deploy
    
+
+## Recruiter chat assistant
+
+The bottom-right "Ask about Bhanu" widget answers recruiter questions from
+this portfolio's own data, including job-description fit checks with live
+project links. It works in the browser with no server; setting
+`REACT_APP_CHAT_API_URL` at build time switches it to the VPS chat API in
+[`server/chat-api/`](server/chat-api/README.md), which holds the LLM URL and
+API key server-side. The key never goes in this frontend.

@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# secrets (VPS chat API key lives in server/chat-api/.env on the VPS only)
+.env
