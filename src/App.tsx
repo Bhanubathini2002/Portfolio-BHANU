@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Main, Timeline, Expertise, Project, About, Contact, Navigation, Footer } from "./components";
+import { Main, Timeline, Expertise, Project, About, Contact, Navigation, Footer, ChatAssistant } from "./components";
 import "./index.scss";
 
 type Mode = "dark" | "light";
@@ -41,6 +41,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <ChatAssistant />
     </div>
   );
 }

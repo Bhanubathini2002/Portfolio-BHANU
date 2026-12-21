@@ -1,0 +1,19 @@
+[Unit]
+Description=Portfolio recruiter chat API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/portfolio-chat
+EnvironmentFile=/opt/portfolio-chat/.env
+ExecStart=/usr/bin/python3 /opt/portfolio-chat/server.py
+Restart=on-failure
+RestartSec=3
+# Runs as a dedicated unprivileged user; create it once:
+#   sudo useradd --system --home /opt/portfolio-chat portfolio-chat
+User=portfolio-chat
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
